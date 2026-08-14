@@ -377,24 +377,19 @@
 							<type>int</type>
 						</property>
 						<property>
-							<name>forceRootBlockPTag</name>
-							<value>true</value>
-							<type>boolean</type>
+							<name>maxlength</name>
+							<value/>
+							<type>int</type>
 						</property>
 						<property>
-							<name>forcePTags</name>
-							<value>true</value>
-							<type>boolean</type>
-						</property>
-						<property>
-							<name>forceBRTags</name>
+							<name>autoGrow</name>
 							<value>false</value>
 							<type>boolean</type>
 						</property>
 						<property>
-							<name>supportedChannels</name>
-							<value/>
-							<type>supportedChannels</type>
+							<name>enableSpellCheck</name>
+							<value>true</value>
+							<type>boolean</type>
 						</property>
 						<property>
 							<name>rteConfiguration</name>
@@ -403,13 +398,28 @@
 						</property>
 						<property>
 							<name>imageManager</name>
-							<value>existingImages,uploadImages</value>
+							<value>picsum</value>
 							<type>datasource:image</type>
 						</property>
 						<property>
 							<name>videoManager</name>
 							<value/>
 							<type>datasource:video</type>
+						</property>
+						<property>
+							<name>audioManager</name>
+							<value/>
+							<type>datasource:audio</type>
+						</property>
+						<property>
+							<name>fileManager</name>
+							<value/>
+							<type>datasource:item</type>
+						</property>
+						<property>
+							<name>addMedia</name>
+							<value>true</value>
+							<type>boolean</type>
 						</property>
 					</properties>
 					<constraints>
